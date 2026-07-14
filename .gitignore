@@ -1,0 +1,37 @@
+# Android
+*.iml
+.gradle/
+/build/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+.kotlin/
+
+# Local config - JANGAN di-commit
+local.properties
+
+# Firebase - JANGAN di-commit (repo public)
+google-services.json
+
+# Android Studio / IntelliJ
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Log
+*.log
+build_output.txt

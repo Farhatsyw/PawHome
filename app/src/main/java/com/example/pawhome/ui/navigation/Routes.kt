@@ -1,0 +1,40 @@
+package com.example.pawhome.ui.navigation
+
+object Routes {
+    const val SPLASH = "splash"
+    const val WELCOME = "welcome"
+    const val LOGIN = "login"
+    const val REGISTER = "register"
+    const val HOME = "home"
+    const val SEARCH = "search"
+    const val PET_DETAIL = "pet_detail/{petId}"
+    const val ADOPT = "adopt/{petId}"
+    const val FAVORITE = "favorite"
+    const val PROFILE = "profile"
+    const val COMMUNITY_CHAT = "community_chat"
+    const val SUBMIT_PET = "submit_pet"
+    const val MY_ADOPTIONS = "my_adoptions"
+    const val MY_UPLOADED_PETS = "my_uploaded_pets"
+    const val EDIT_PET = "edit_pet/{petId}"
+    const val PET_APPLICANTS = "pet_applicants/{petId}/{petName}"
+    const val ADMIN_DASHBOARD = "admin_dashboard"
+    const val ADMIN_VERIFICATION = "admin_verification"
+    const val ADMIN_PET_MANAGEMENT = "admin_pet_management"
+    const val ADMIN_ADOPTIONS = "admin_adoptions"
+    const val ADMIN_USERS = "admin_users"
+    const val ADMIN_STATS = "admin_stats"
+    const val ADMIN_SUBMIT_PET = "admin_submit_pet"
+    // Settings routes
+    const val EDIT_PROFILE = "edit_profile"
+    const val NOTIFICATIONS = "notifications"
+    const val CHANGE_PASSWORD = "change_password"
+    const val HELP_CENTER = "help_center"
+    const val REPORT_ISSUE = "report_issue"
+    const val ABOUT = "about"
+
+    fun petDetail(petId: String) = "pet_detail/$petId"
+    fun adopt(petId: String) = "adopt/$petId"
+    fun editPet(petId: String) = "edit_pet/$petId"
+    fun petApplicants(petId: String, petName: String) =
+        "pet_applicants/$petId/${java.net.URLEncoder.encode(petName, "UTF-8")}"
+}
